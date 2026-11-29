@@ -28,6 +28,18 @@ Practical security review for product code. Passing functional tests is **not** 
 - CORS is not access control.
 - No single control is enough (SAST ≠ SCA ≠ human review).
 
+## Severity guide (for findings)
+
+| Severity | Use when | Typical action |
+| -------- | -------- | -------------- |
+| Critical | Auth bypass, RCE, secret leak in production path | Block release; fix/rotate immediately |
+| High | IDOR on sensitive data, stored XSS, SSRF to internal network | Fix before merge/deploy |
+| Medium | Missing rate limit, verbose errors, weak cookie flags | Schedule fix; document residual risk |
+| Low | Defense-in-depth gap with limited exploitability | Track; fix opportunistically |
+| Info | Hardening suggestion without clear exploit path | Optional improvement |
+
+Always state **impact**, **likelihood**, and **evidence** (file/endpoint). Do not invent scanner output.
+
 ## Review checklist
 
 Skip categories with no exposure and say what was out of scope.
