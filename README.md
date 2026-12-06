@@ -6,7 +6,6 @@ Part of the **Verdicspec** ecosystem: [Verdicspec](https://github.com/luismpenho
 
 [![Skills Validation](https://github.com/luismpenholato/verdicspec-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/luismpenholato/verdicspec-skills/actions/workflows/validate-skills.yml)
 [![MIT License](https://img.shields.io/github/license/luismpenholato/verdicspec-skills)](LICENSE)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/luismpenholato?label=Sponsor&logo=githubsponsors&logoColor=white&color=ea4aaa)](https://github.com/sponsors/luismpenholato)
 
 ## About
 
@@ -146,7 +145,6 @@ See [SECURITY.md](SECURITY.md). Do not open public issues for security-sensitive
 ## Support
 
 - [Issues](https://github.com/luismpenholato/verdicspec-skills/issues) for bugs, corrections and skill requests
-- [GitHub Sponsors](https://github.com/sponsors/luismpenholato) for Verdicspec / Nebula maintenance
 
 ## License
 
