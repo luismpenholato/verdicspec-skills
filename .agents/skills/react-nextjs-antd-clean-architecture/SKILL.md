@@ -22,6 +22,15 @@ Skill for creating and maintaining React 19 + Next.js 16 frontends with feature 
 - Projects where Tailwind or Shadcn is the primary design system.
 - Applications that use GraphQL instead of REST for data fetching.
 
+## Working agreement
+
+1. Inspect the Next.js version, router conventions, rendering boundaries, API client, design system, state strategy and test setup before editing.
+2. Preserve existing conventions and dependencies; use the defaults below only where the project does not already decide.
+3. Keep App Router files thin, make client boundaries intentional, and keep domain behavior inside the feature slice.
+4. Verify with lint, type-check/build and focused tests. Exercise loading, error, empty, validation and authorization states for user-facing flows.
+
+Done means the feature is reachable, server/client boundaries are valid, the UI is accessible and responsive enough for its context, and meaningful behavior is tested.
+
 ## Expected structure
 
 ```txt
