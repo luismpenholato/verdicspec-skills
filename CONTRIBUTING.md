@@ -65,15 +65,15 @@ description: When to use this skill — be specific so the agent can find it.
 ```bash
 npm ci
 npm run validate
-npx skills add luismpenholato/verdic-skills --list
-npx skills add luismpenholato/verdic-skills --skill skill-name
+npx skills add luismpenholato/verdicspec-skills --list
+npx skills add luismpenholato/verdicspec-skills --skill skill-name
 ```
 
 Validate in the target agent that the skill is discovered and applied.
 
 ## Report bugs
 
-Use [Issues](https://github.com/luismpenholato/verdic-skills/issues) for incorrect content, broken links, or skills that induce wrong behavior.
+Use [Issues](https://github.com/luismpenholato/verdicspec-skills/issues) for incorrect content, broken links, or skills that induce wrong behavior.
 
 For vulnerabilities or malicious content, see [SECURITY.md](SECURITY.md).
 
