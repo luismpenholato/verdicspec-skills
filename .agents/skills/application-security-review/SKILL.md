@@ -20,6 +20,15 @@ Practical security review for product code. Passing functional tests is **not** 
 - Full red-team / penetration test engagements (use specialized process).
 - Inventing scanner results that were not executed.
 
+## Working agreement
+
+1. Establish the assets, actors, trust boundaries and exposed entry points before reviewing controls.
+2. Trace attacker-controlled data to sensitive actions and prioritize exploitable paths over checklist completion.
+3. Separate observed evidence, inferred risk and recommended defense; never fabricate tool output or certainty.
+4. Recommend the smallest effective fix, then verify authorization, validation, secret handling and logging at the boundary.
+
+Done means findings are reproducible and prioritized, affected code or configuration is named, residual risk is explicit, and any security checks actually run are reported.
+
 ## Principles
 
 - Fail closed; default deny; least privilege.

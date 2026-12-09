@@ -1,0 +1,24 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Application stacks",
+      "description": "Architecture guidance for .NET, Angular and React/Next.js applications.",
+      "skills": [
+        "dotnet-backend-clean-architecture",
+        "angular-frontend-clean-architecture",
+        "react-nextjs-antd-clean-architecture"
+      ]
+    },
+    {
+      "title": "Engineering practices",
+      "description": "Security, API testing and production observability workflows.",
+      "skills": [
+        "application-security-review",
+        "api-http-testing",
+        "observability-logging"
+      ]
+    }
+  ]
+}

@@ -22,6 +22,15 @@ Guide for creating and maintaining .NET 10 backends with Clean Architecture, CQR
 - Codebases that use EF Migrations instead of FluentMigrator.
 - Projects that already follow a different, established backend pattern.
 
+## Working agreement
+
+1. Inspect the solution, target framework, package versions, persistence choice, naming conventions and existing feature slices first.
+2. Extend the established architecture instead of introducing a second pattern; adapt examples to the project's actual packages and hosting model.
+3. Keep transport, application, domain and infrastructure responsibilities explicit, with validation and authorization at the correct boundary.
+4. Run formatting, build and focused tests, plus migration or integration checks when the change affects them.
+
+Done means the feature is registered and reachable, invalid input and failure outcomes are mapped consistently, persistence changes are reproducible, and tests cover business behavior.
+
 ## Target stack
 
 | Technology | Usage |

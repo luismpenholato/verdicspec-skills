@@ -5,7 +5,9 @@ Reusable [Agent Skills](https://skills.sh) for **.NET**, **Angular**, **React / 
 Part of the **Verdicspec** ecosystem: [Verdicspec](https://github.com/luismpenholato/verdicspec) is the portable specification-driven method; **Verdicspec Skills** is the installable library of concrete skill recipes agents follow in day-to-day coding.
 
 [![Skills Validation](https://github.com/luismpenholato/verdicspec-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/luismpenholato/verdicspec-skills/actions/workflows/validate-skills.yml)
+[![skills.sh](https://skills.sh/b/luismpenholato/verdicspec-skills)](https://skills.sh/luismpenholato/verdicspec-skills)
 [![MIT License](https://img.shields.io/github/license/luismpenholato/verdicspec-skills)](LICENSE)
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/luismpenholato?label=Sponsor&logo=githubsponsors&logoColor=white&color=ea4aaa)](https://github.com/sponsors/luismpenholato)
 
 ## About
 
@@ -145,6 +147,7 @@ See [SECURITY.md](SECURITY.md). Do not open public issues for security-sensitive
 ## Support
 
 - [Issues](https://github.com/luismpenholato/verdicspec-skills/issues) for bugs, corrections and skill requests
+- [GitHub Sponsors](https://github.com/sponsors/luismpenholato) for Verdicspec / Nebula maintenance
 
 ## License
 
