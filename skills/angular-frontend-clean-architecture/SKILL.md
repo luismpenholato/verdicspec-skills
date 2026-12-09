@@ -22,6 +22,15 @@ Guide for creating and maintaining Angular frontends with **features** structure
 - Applications that use another design system as the primary UI kit (e.g., Angular Material).
 - Library-only projects without routed pages or feature screens.
 
+## Working agreement
+
+1. Inspect the existing Angular version, folder conventions, routing, UI kit, state strategy and test setup before creating files.
+2. Preserve established conventions when they differ from the defaults below; explain any deliberate deviation.
+3. Implement the smallest vertical slice that satisfies the request, keeping routes thin and business behavior in the feature.
+4. Verify with the project's formatter, type-check/build and focused tests. Do not claim a check was run when it was not.
+
+Done means the feature is reachable through the intended route, handles loading/error/empty states, has accessible interactions, and has focused tests for its meaningful behavior.
+
 ## Target stack
 
 | Technology | Usage |
