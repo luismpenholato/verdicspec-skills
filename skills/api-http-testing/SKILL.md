@@ -19,6 +19,15 @@ Guide for testing REST APIs with a clear pyramid: fast unit tests for handlers/v
 - Load/performance testing as the primary goal.
 - Testing third-party SaaS APIs you do not own (mock at the boundary instead).
 
+## Working agreement
+
+1. Read the route, handler, validator, persistence and existing test conventions before choosing the test boundary.
+2. Start with deterministic unit tests, then add integration coverage where serialization, middleware, authentication or persistence can change the result.
+3. Assert the public contract (status, problem shape and relevant fields) without over-specifying implementation details.
+4. Run focused tests first, then the project's broader test command when practical; report skipped checks and infrastructure limits.
+
+Done means important success and failure paths are covered, tests are isolated and repeatable, and the suite gives useful diagnostics when behavior regresses.
+
 ## Test pyramid
 
 | Layer | Scope | Speed | Tools (examples) |
