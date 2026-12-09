@@ -20,6 +20,15 @@ Make failures diagnosable without leaking secrets. Prefer structured logs, corre
 - Replacing a proper debugger session for a single local failure.
 - Logging for the sake of logging (noise without questions to answer).
 
+## Working agreement
+
+1. Begin with the operational question: what must an operator detect, correlate, measure or debug?
+2. Inspect the current logger, tracing, metrics, hosting and redaction conventions before adding instrumentation.
+3. Instrument boundaries and meaningful events, avoid duplicate exception logs, and keep sensitive data out of telemetry by default.
+4. Verify emitted fields, propagation and failure behavior with focused tests or a local diagnostic run when available.
+
+Done means operators can correlate a request or job across relevant boundaries, key outcomes have useful metrics or logs, and privacy/noise trade-offs are documented.
+
 ## Principles
 
 - Logs answer **who/what/when/where/outcome** for a request or job.
