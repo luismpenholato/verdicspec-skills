@@ -1,5 +1,5 @@
 {
-  "name": "verdic-skills",
+  "name": "verdicspec-skills",
   "version": "0.1.0",
   "private": true,
   "description": "Reusable Agent Skills for .NET, Angular, React and Clean Architecture workflows.",
